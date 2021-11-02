@@ -1,12 +1,19 @@
 
 # i2.wrapper
 
-## Wrap class
+* Why not do decorators "the normal way"?
+    * Make Frequent patterns easy (and correct)
+    * Build a components+combinators framework for wrappers
+    * Closures don't pickle
+* The `Wrap` class
+* The `Ingress` class
+
+## The `Wrap` class
 
 ![image](https://user-images.githubusercontent.com/1906276/139930571-cfd136fa-feb9-4ac9-b0b0-384e80039ecc.png)
 
 
-## Ingress class
+## The `Ingress` class
 
 The `Ingress` class offers a template for creating ingress classes. 
 
