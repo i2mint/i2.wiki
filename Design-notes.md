@@ -3,7 +3,8 @@
 
 ## Wrap class
 
-![image](https://user-images.githubusercontent.com/1906276/139927736-65bf1c34-f261-4ede-b175-67ba7786057c.png)
+![image](https://user-images.githubusercontent.com/1906276/139930571-cfd136fa-feb9-4ac9-b0b0-384e80039ecc.png)
+
 
 ## Ingress class
 
@@ -17,4 +18,5 @@ so once you understand how to use it, you'll probably create a correct wrapper f
 Further, if you're writing a general wrapping tool (e.g. your own currying machine, some rule-based input casting function, etc.)
 then you'll find that using `Ingres` will usually with on the complexity, readability and/or efficiency front.
 
-![image](https://user-images.githubusercontent.com/1906276/139927913-c2fd9cdb-bde8-4c59-984e-8ad348eb4a86.png)
+![image](https://user-images.githubusercontent.com/1906276/139930396-a09181af-9d26-441d-808e-02d5b0865ccc.png)
+
