@@ -23,7 +23,8 @@ As a result, your code will usually be less complex, easier to read, and more ef
 So why use the `Ingress` class at all? For one, because it'll take care of some common mechanics for you, 
 so once you understand how to use it, you'll probably create a correct wrapper faster. 
 Further, if you're writing a general wrapping tool (e.g. your own currying machine, some rule-based input casting function, etc.)
-then you'll find that using `Ingres` will usually with on the complexity, readability and/or efficiency front.
+that needs to build wrappers according to some context-aware logic, 
+then you might find that using `Ingress` will help. 
 
 ![image](https://user-images.githubusercontent.com/1906276/139930396-a09181af-9d26-441d-808e-02d5b0865ccc.png)
 
