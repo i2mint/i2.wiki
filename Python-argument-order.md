@@ -42,6 +42,6 @@ The inspect module provides several functions and classes to help get informatio
 
 For more information about the order and kinds of arguments and parameters in Python, see the following sections of the current page:
 
-- [[Parameter.kind](https://docs.python.org/3/library/inspect.html#inspect.Parameter.kind)](https://docs.python.org/3/library/inspect.html#inspect.Parameter.kind)
-- [[Signature object](https://docs.python.org/3/library/inspect.html#inspect.Signature)](https://docs.python.org/3/library/inspect.html#inspect.Signature)
-- [[Argument Clinic](https://docs.python.org/3/howto/clinic.html#clinic-argument-kinds)](https://docs.python.org/3/howto/clinic.html#clinic-argument-kinds)
+- [Parameter.kind](https://docs.python.org/3/library/inspect.html#inspect.Parameter.kind)
+- [Signature object](https://docs.python.org/3/library/inspect.html#inspect.Signature)
+- [Argument Clinic](https://devguide.python.org/development-tools/clinic/)
